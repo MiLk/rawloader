@@ -67,7 +67,7 @@ mod packed;
 mod pumps;
 mod ljpeg;
 pub mod cfa;
-mod tiff;
+pub(crate) mod tiff;
 mod ciff;
 mod mrw;
 mod arw;
@@ -107,7 +107,8 @@ pub trait Decoder {
 /// Buffer to hold an image in memory with enough extra space at the end for speed optimizations
 #[derive(Debug, Clone)]
 pub struct Buffer {
-  buf: Vec<u8>,
+  /// buffer data
+  pub buf: Vec<u8>,
   size: usize,
 }
 

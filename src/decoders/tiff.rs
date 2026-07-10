@@ -1,3 +1,5 @@
+#![allow(missing_docs)]
+
 use std::collections::HashMap;
 use std::str;
 
@@ -38,6 +40,7 @@ pub enum Tag {
   PanaOffsets      = 0x0118,
   GrayResponse     = 0x0123,
   Software         = 0x0131,
+  DateTime         = 0x0132,
   TileWidth        = 0x0142,
   TileLength       = 0x0143,
   TileOffsets      = 0x0144,
